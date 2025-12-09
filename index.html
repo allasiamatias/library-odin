@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Odin</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="header-title">Odin Library</h1>
+    </header>
+
+    <section class="section">
+        <div class="books">
+            <div class="book-card">
+                <h3 class="book-card-title">Titulo</h3>
+                <p class="book-card-author">Autor</p>
+                <p class="book-card-pages">n° de paginas</p>
+                <p class="book-card-read">leido o no </p>
+                <div class="book-card-btn">
+                    <button class="book-card-btn-delete">Eliminar Libro</button>
+                    <button class="book-card-btn-change">Marcar Leido</button>
+                </div>
+            </div>
+    </div>
+
+    <div class="button-new-book">
+        <button class="new-book-btn">Nuevo Libro</button>
+    </div>
+
+    <div class="form-new-book ">
+        <form action="post">
+            <label for="title">Titulo:</label>
+            <input type="text" id="title" name="title">
+            <label for="author">Autor:</label>
+            <input type="text" id="author" name="author">
+            <label for="pages">Paginas:</label>
+            <input type="text" id="pages" name="pages">
+            <label for="read-status">Leido:</label>
+            <div class="read-status">
+                <input type="radio" id="si" name="leido" value="si" >
+                <label for="si"> Si </label>
+                <input type="radio" id="no" name="leido" value="no">
+                <label for="no">No</label>
+            </div>
+
+            <button class="btn-cargar" type="submit"> Cargar Libro</button>
+        </form>
+    </div>
+    </section>
+
+    <footer class="footer">
+        <p>All Rigths Reserved</p>
+    </footer>
+
+
+<script src="./js/script.js"></script>
+</body>
+</html>

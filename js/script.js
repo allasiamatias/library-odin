@@ -1,5 +1,9 @@
-
-
+const bookCard = document.querySelector(".book-card")
+const bookCardTitle = document.querySelector(".book-card-title")
+const bookCardAuthor = document.querySelector(".book-card-author")
+const bookCardPages = document.querySelector(".book-card-pages")
+const bookCardReadStatus = document.querySelector(".book-card-read")
+const section = document.querySelector(".section")
 
 const myLibrary = [
     {
